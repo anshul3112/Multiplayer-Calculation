@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #ffffff;
+  color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-theme-light {
+  color-scheme: light;
+}
+
+.app-theme-dark {
+  color-scheme: dark;
+}
+
+.app-theme-dark main section {
+  background: rgba(12, 12, 18, 0.9) !important;
+  border-color: rgba(147, 51, 234, 0.35) !important;
+  color: #e2e8f0 !important;
+}
+
+.app-theme-dark .bg-white,
+.app-theme-dark .bg-white\/70,
+.app-theme-dark .bg-white\/80,
+.app-theme-dark .bg-slate-50,
+.app-theme-dark .bg-slate-100 {
+  background: rgba(15, 15, 24, 0.92) !important;
+}
+
+.app-theme-dark .border-slate-100,
+.app-theme-dark .border-slate-200,
+.app-theme-dark .border-slate-300,
+.app-theme-dark .border-white\/60 {
+  border-color: rgba(147, 51, 234, 0.3) !important;
+}
+
+.app-theme-dark .text-slate-900 {
+  color: #f8fafc !important;
+}
+
+.app-theme-dark .text-slate-800,
+.app-theme-dark .text-slate-700,
+.app-theme-dark .text-slate-600,
+.app-theme-dark .text-slate-500 {
+  color: #cbd5e1 !important;
+}
+
+.app-theme-dark input,
+.app-theme-dark select,
+.app-theme-dark textarea {
+  background: #0f0f1a !important;
+  color: #f8fafc !important;
+  border-color: rgba(147, 51, 234, 0.35) !important;
+}
+
+.app-theme-dark table {
+  color: #e2e8f0 !important;
+}
+
+.app-theme-dark .bg-slate-900 {
+  background-color: #6d28d9 !important;
+}
+
+.app-theme-dark .hover\:bg-slate-700:hover {
+  background-color: #7c3aed !important;
+}
+
+/* Dark mode overrides for colored card backgrounds in LearnPage */
+.app-theme-dark .bg-amber-50 {
+  background: rgba(92, 51, 23, 0.5) !important;
+  color: #fcd34d !important;
+}
+
+.app-theme-dark .bg-emerald-50 {
+  background: rgba(5, 46, 22, 0.5) !important;
+  color: #86efac !important;
+}
+
+.app-theme-dark .bg-sky-50 {
+  background: rgba(7, 33, 66, 0.5) !important;
+  color: #7dd3fc !important;
+}
+
+.app-theme-dark .bg-rose-50 {
+  background: rgba(63, 7, 18, 0.5) !important;
+  color: #fb7185 !important;
+}
+
+.app-theme-dark .bg-slate-100,
+.app-theme-dark .hover\:bg-slate-200:hover {
+  background: rgba(30, 30, 50, 0.6) !important;
+}

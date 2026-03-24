@@ -1,0 +1,16 @@
+import { app } from "./app.js";
+import { connectDB } from "./config/db.js";
+import { env } from "./config/env.js";
+
+const bootstrap = async () => {
+  await connectDB();
+
+  app.listen(env.port, () => {
+    console.log(`Server running on port ${env.port}`);
+  });
+};
+
+bootstrap().catch((error) => {
+  console.error("Failed to bootstrap server", error);
+  process.exit(1);
+});
